@@ -12,7 +12,7 @@ Not much is needed to upload a changed map to use for everyone. You will need:
 
 You certainly have the first two. To get a Github account, simply sign up with the button at the top right:
 
-Sign up here
+![Sign up here](commit_changes.png https://raw.githubusercontent.com/wiki/StickMUDCrowdmap/images/signup_button.jpg)
 
 To create your fork, go to [https://github.com/StickMUD/StickMUDCrowdmap](https://github.com/StickMUD/StickMUDCrowdmap) and click on the Fork button at the top right:
 
