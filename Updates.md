@@ -34,7 +34,7 @@ A change in the context of the crowdmap contains of 4 parts:
 ### Uploading the changed map
 This is probably the most important step as it uploads the changed map data to Github. For this, first export your map from Mudlet with the command `map save custom` and rename that file to `map`. If you are on Windows and get a warning about file endings, you can safely ignore it.
 
-Then log into your Github account (if you haven't done so already) and go to `https://github.com/<username>/StickMUDCrowdmap/tree/gh-pages/Map` (where `<username>` is replaced by your Github user name), which is a folder in your copy of the crowdmap repository.
+Then log into your Github account (if you haven't done so already) and go to `https://github.com/<username>/StickMUDCrowdmap/tree/gh-pages/map` (where `<username>` is replaced by your Github user name), which is a folder in your copy of the crowdmap repository.
 
 Press the Upload files button right above the file listing:
 
